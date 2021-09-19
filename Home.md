@@ -8,7 +8,18 @@ $ git add *     # *の部分は個別のファイル名でも良い（*は全て
 ~~~
 $ git commit -m '何かメッセージを書く'
 ~~~
+
+初めてpushするときだけ
 ~~~
-$ git push origin main
+$ git push -u origin main
+# あるいは
+$ git push --set-upstream origin main
 ~~~
+
+これをすることで、2回目以降は
+~~~
+$ git push
+~~~
+だけでpushすることができます。
+詳しくは「上流ブランチ」で検索してみてください。
 
